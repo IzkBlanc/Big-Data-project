@@ -74,7 +74,7 @@ class AplicacaoDadosEscola(ctk.CTk):
         self.status_label = ctk.CTkLabel(self.sidebar, text="Status: Aguardando...", font=ctk.CTkFont(size=10))
         self.status_label.grid(row=9, column=0, padx=18, pady=10, sticky="s")
 
-        # Área principal de gráficos (scrollable)
+        # Área principal de gráficos 
         self.frame_principal = ctk.CTkFrame(self, corner_radius=0)
         self.frame_principal.grid(row=0, column=1, sticky="nsew", padx=10, pady=10)
         self.frame_principal.grid_rowconfigure(0, weight=1)
@@ -367,7 +367,7 @@ class AplicacaoDadosEscola(ctk.CTk):
         self.atualizar_status("Segmentos exibidos")
 
     # -------------------------
-    # Turnos (pie com nº+%)
+    # Turnos
     # -------------------------
     def mostrar_turnos(self):
         if self.df_turmas is None:
